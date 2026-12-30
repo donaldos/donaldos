@@ -33,6 +33,8 @@
 
 ### 🎙️ AI / 음성
 ![ASR](https://img.shields.io/badge/ASR-Speech_Recognition-FF6B6B?style=flat-square)
+![Qwen3-ASR](https://img.shields.io/badge/Qwen3--ASR-Alibaba_Qwen-615CED?style=flat-square)
+![NVIDIA NeMo Speech](https://img.shields.io/badge/NVIDIA_NeMo-Speech-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Kaldi](https://img.shields.io/badge/Kaldi-Framework-4ECDC4?style=flat-square)
 ![Whisper](https://img.shields.io/badge/OpenAI_Whisper-Fine--tuning-412991?style=flat-square&logo=openai&logoColor=white)
 ![FastWhisper](https://img.shields.io/badge/FastWhisper-CTranslate2-FF9500?style=flat-square)
@@ -67,6 +69,14 @@
 ---
 
 ## 💼 Experience
+
+### [페르소나에이아이](https://www.personaai.co.kr) — AI음성 연구소 PM
+`2026.08 ~ 현재`
+
+- 🏛️ **공공기관 챗봇 및 AI 회의록 솔루션 공급** PM
+- 🤖 **AI 솔루션 개발** PM
+
+---
 
 ### [윈비트](https://www.winbit.co.kr/) — 공공AX사업
 `2026.06 ~ 2026.07`
