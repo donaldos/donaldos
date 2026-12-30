@@ -4,8 +4,6 @@
 
 [![Email](https://img.shields.io/badge/Email-donaldos.kim%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:donaldos.kim@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-donaldoskim-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/donaldoskim)
-[![Phone](https://img.shields.io/badge/Tel-010--6385--2488-25D366?style=flat-square&logo=whatsapp&logoColor=white)](tel:010-6385-2488)
-
 ---
 
 ## 🧭 About Me
@@ -39,7 +37,8 @@
 ![Whisper](https://img.shields.io/badge/OpenAI_Whisper-Fine--tuning-412991?style=flat-square&logo=openai&logoColor=white)
 ![FastWhisper](https://img.shields.io/badge/FastWhisper-CTranslate2-FF9500?style=flat-square)
 ![Pocketsphinx](https://img.shields.io/badge/Pocketsphinx-GMM--HMM-6C757D?style=flat-square)
-![TTS](https://img.shields.io/badge/TTS-Pronunciation_Assessment-28A745?style=flat-square)
+![TTS](https://img.shields.io/badge/TTS-Speech_Synthesis-28A745?style=flat-square)
+![Pronunciation Assessment](https://img.shields.io/badge/Pronunciation-Assessment-17A2B8?style=flat-square)
 
 ### 🤖 LLM / RAG
 ![LangChain](https://img.shields.io/badge/LangChain-RAG_Pipeline-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
@@ -94,9 +93,9 @@
 ### 프리랜서 — AI 컨설팅
 `2025.12 ~ 2026.05`
 
-- 🗳️ **[2026년 지방선거 및 국회의원 재보권설거 예측/분석 RAG 시스템](https://github.com/donaldos/Election-Prediction-Program)**
+- 🗳️ **[2026년 지방선거 및 국회의원 재보궐선거 예측/분석 RAG 시스템](https://github.com/donaldos/Election-Prediction-Program)**
 - 📈 **[특정주식 분석 및 예측 시스템](https://github.com/donaldos/stock_prediction_plan)**
-- 🍎 **사과 그을음점무늬병 AI 시스템 개발을 위한 데이터베이스 구축 컨설팅** (w. 국립경상대학교 원예과학부)
+- 🍎 **사과 그을음점무늬병 AI 시스템 개발을 위한 데이터베이스 구축 컨설팅** (w. 경상국립대학교 원예과학부)
 
 ---
 
@@ -145,6 +144,18 @@
 
 - 🗣️ **Dr.Speaking** 영어·중국어 발음교정 엔진 개발 (HTK 프레임워크)
 - 🔊 나랏말 TTS 음성 DB 구축
+
+---
+
+## 🎓 Education
+
+### 대전대학교 대학원 — 정보통신공학과 석사
+`1999.03 ~ 2001.08`
+
+- 📝 **학위논문**: *Dynamic Redundant Audio Transmission for Packet Loss Recovery in Internet Phone*
+
+### 대전대학교 — 정보통신공학과 학사
+`1992.03 ~ 1999.02`
 
 ---
 
